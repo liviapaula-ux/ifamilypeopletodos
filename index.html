@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iFamily | Linha do Tempo e Resumo</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .brand-red { background-color: #EA1D2C; }
+        .brand-red-text { color: #EA1D2C; }
+        .hover-lift { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        
+        [data-page] { display: none; }
+        [data-page].active { display: block; }
+
+        /* Estilos específicos para a Timeline Vertical */
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 20px;
+            width: 2px;
+            background: linear-gradient(to bottom, #EA1D2C, #EA1D2C 50%, #cbd5e1 50%, #cbd5e1);
+            background-size: 100% 20px;
+            opacity: 0.3;
+        }
+
+        @media (min-width: 768px) {
+            .timeline-container::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 font-sans text-gray-800">
+
+    <!-- PAGE 1: LINHA DO TEMPO (VERTICAL) -->
+    <section data-page="timeline" class="active">
+        <header class="bg-white border-b border-gray-200 py-8 px-6 shadow-sm">
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-6">
+                <div>
+                    <h1 class="text-4xl font-black brand-red-text tracking-tighter">iFamily | Linha do tempo</h1>
+                    <p class="text-gray-500 mt-2 font-medium">
+                        Início do programa 'gestantes' — <span class="text-red-600">2019</span>: Empresa Cidadã Maternidade (180 dias)
+                    </p>
+                </div>
+                <div class="bg-gray-50 px-6 py-3 rounded-2xl border border-gray-100">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-1">Proposta de Valor</p>
+                    <p class="text-sm font-bold text-gray-700">Apoio Gestantes, parceiros e liderança</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-5xl mx-auto px-6 py-16">
+            
+            <div class="relative timeline-container">
+                
+                <!-- 2020 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-12 md:mb-24 group">
+                    <div class="hidden md:block w-1/2 pr-12 text-right">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 inline-block text-left max-w-xs hover-lift">
+                            <ul class="text-xs text-gray-600 space-y-1">
+                                <li>• Kit bebe (Laços)</li>
+                                <li>• Vouchers R$100 (Livro-Americanas)</li>
+                                <li>• Coaching Sumala / Programa SAS</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full brand-red text-white shadow-lg shadow-red-200 border-4 border-white absolute left-0 md:static">
+                        <span class="text-[10px] font-bold">2020</span>
+                    </div>
+                    <div class="w-full md:w-1/2 pl-12 md:pl-12">
+                        <div class="bg-red-50 text-red-700 px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">Início iFamily / Voucher + Coach</div>
+                        <h3 class="text-2xl font-black text-gray-900">2020</h3>
+                        <div class="mt-2 grid grid-cols-3 gap-4 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-gray-900 text-sm">2779</span> FLs</div>
+                            <div><span class="block text-gray-900 text-sm">45 MM</span> ped/mês</div>
+                            <div><span class="block text-red-600 text-sm">21 (0.07%)</span> Licenças</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2021 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-12 md:mb-24 group">
+                    <div class="w-full md:w-1/2 pr-0 md:pr-12 text-left md:text-right pl-12 md:pl-0">
+                        <div class="bg-red-500 text-white px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">+Kit Mães / +Kit Bebe</div>
+                        <h3 class="text-2xl font-black text-gray-900">2021</h3>
+                        <div class="mt-2 grid grid-cols-3 gap-4 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-gray-900 text-sm">5039</span> FLs</div>
+                            <div><span class="block text-gray-900 text-sm">60 MM</span> ped/mês</div>
+                            <div><span class="block text-red-600 text-sm">40 (0.07%)</span> Licenças</div>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full brand-red text-white shadow-lg shadow-red-200 border-4 border-white absolute left-0 md:static">
+                        <span class="text-[10px] font-bold">2021</span>
+                    </div>
+                    <div class="hidden md:block w-1/2 pl-12">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 inline-block text-left max-w-xs hover-lift">
+                            <ul class="text-xs text-gray-600 space-y-1">
+                                <li>• Mudanças do kit baby</li>
+                                <li>• Inclusão kit mães</li>
+                                <li>• Licença pais 60 dias</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2022 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-12 md:mb-24 group">
+                    <div class="hidden md:block w-1/2 pr-12 text-right">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 inline-block text-left max-w-xs hover-lift">
+                            <ul class="text-xs text-gray-600 space-y-1">
+                                <li>• Início acompanhamentos de saúde</li>
+                                <li>• Inclusão de companheiros no programa</li>
+                                <li>• Coach Multitalento</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full brand-red text-white shadow-lg shadow-red-200 border-4 border-white absolute left-0 md:static">
+                        <span class="text-[10px] font-bold">2022</span>
+                    </div>
+                    <div class="w-full md:w-1/2 pl-12">
+                        <div class="bg-red-700 text-white px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">+Saúde / Troca Consultoria</div>
+                        <h3 class="text-2xl font-black text-gray-900">2022</h3>
+                        <div class="mt-2 grid grid-cols-3 gap-4 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-gray-900 text-sm">5547</span> FLs</div>
+                            <div><span class="block text-gray-900 text-sm">67 MM</span> ped/mês</div>
+                            <div><span class="block text-red-600 text-sm">55 (0.09%)</span> Licenças</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2023 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-12 md:mb-24 group">
+                    <div class="w-full md:w-1/2 pr-0 md:pr-12 text-left md:text-right pl-12 md:pl-0">
+                        <div class="bg-zinc-800 text-white px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">Troca plano de saúde</div>
+                        <h3 class="text-2xl font-black text-gray-900">2023</h3>
+                        <div class="mt-2 grid grid-cols-3 gap-4 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-gray-900 text-sm">5228</span> FLs</div>
+                            <div><span class="block text-gray-900 text-sm">80 MM</span> ped/mês</div>
+                            <div><span class="block text-red-600 text-sm font-black">109 (2.08%)</span> Licenças</div>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full brand-red text-white shadow-lg shadow-red-200 border-4 border-white absolute left-0 md:static">
+                        <span class="text-[10px] font-bold">2023</span>
+                    </div>
+                    <div class="hidden md:block w-1/2 pl-12">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 inline-block text-left max-w-xs hover-lift">
+                            <ul class="text-xs text-gray-600 space-y-1">
+                                <li>• Revisão partos Nova Star</li>
+                                <li>• Mudança kit mães</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-12 md:mb-24 group">
+                    <div class="hidden md:block w-1/2 pr-12 text-right">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 inline-block text-left max-w-xs hover-lift">
+                            <ul class="text-xs text-gray-600 space-y-1">
+                                <li>• JIT | Maternar iFood</li>
+                                <li>• Pesquisa detratora</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-12 h-12 rounded-full brand-red text-white shadow-xl shadow-red-200 border-4 border-white absolute left-0 md:static -translate-x-1 md:translate-x-0">
+                        <span class="text-[12px] font-black">2024</span>
+                    </div>
+                    <div class="w-full md:w-1/2 pl-12">
+                        <div class="bg-zinc-800 text-white px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">Crescimento Acelerado</div>
+                        <h3 class="text-2xl font-black text-gray-900">2024</h3>
+                        <div class="mt-2 grid grid-cols-3 gap-4 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-gray-900 text-sm">6180</span> FLs</div>
+                            <div><span class="block text-gray-900 text-sm">100 MM</span> ped/mês</div>
+                            <div><span class="block text-red-600 text-sm font-black">120 (1.94%)</span> Licenças</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2025 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-12 md:mb-24 group">
+                    <div class="w-full md:w-1/2 pr-0 md:pr-12 text-left md:text-right pl-12 md:pl-0">
+                        <div class="bg-yellow-400 text-gray-900 px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">Estudos para remodelagem</div>
+                        <h3 class="text-3xl font-black text-gray-900">2025</h3>
+                        <div class="mt-2 grid grid-cols-3 gap-4 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-gray-900 text-sm">7390</span> FLs</div>
+                            <div><span class="block text-gray-900 text-sm">120 MM</span> ped/mês</div>
+                            <div><span class="block text-red-600 text-sm">84 (1.14%)*</span> Licenças</div>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-14 h-14 rounded-full brand-red text-white shadow-2xl shadow-red-300 border-4 border-white absolute left-0 md:static -translate-x-2 md:translate-x-0">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <div class="hidden md:block w-1/2 pl-12">
+                        <div class="bg-zinc-900 p-6 rounded-2xl shadow-2xl text-white inline-block text-left max-w-xs">
+                            <p class="text-xs text-zinc-400 italic">Em andamento: Estrutura renovada para suportar o crescimento da base de colaboradores.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2026 -->
+                <div class="relative flex items-center justify-between md:justify-normal mb-8 group">
+                    <div class="hidden md:block w-1/2 pr-12 text-right">
+                        <div class="bg-[#EA1D2C] p-6 rounded-2xl shadow-2xl text-white inline-block text-left max-w-xs">
+                            <p class="text-xs font-bold text-red-100 italic">Lançamento oficial do novo modelo de acolhimento e suporte iFamily.</p>
+                        </div>
+                    </div>
+                    <div class="z-10 flex items-center justify-center w-14 h-14 rounded-full bg-zinc-900 text-white shadow-2xl border-4 border-white absolute left-0 md:static -translate-x-2 md:translate-x-0">
+                        <i data-lucide="rocket" class="w-6 h-6"></i>
+                    </div>
+                    <div class="w-full md:w-1/2 pl-12">
+                        <div class="bg-green-500 text-white px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider inline-block mb-2">Novo Programa</div>
+                        <h3 class="text-3xl font-black text-gray-900">2026</h3>
+                        <div class="mt-2 text-[10px] font-bold text-gray-400 uppercase">
+                            <div><span class="block text-green-600 text-sm">Expandido</span> Alcance Global</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Navigation -->
+            <div class="mt-24 space-y-12">
+                <div class="text-center">
+                    <button onclick="switchPage('summary')" class="brand-red text-white px-10 py-5 rounded-2xl font-black text-xl hover:bg-red-700 transition-all shadow-xl hover:shadow-red-200 inline-flex items-center group">
+                        Venha conhecer o novo programa 
+                        <i data-lucide="arrow-right" class="ml-3 w-6 h-6 group-hover:translate-x-2 transition-transform"></i>
+                    </button>
+                </div>
+            </div>
+
+        </main>
+    </section>
+
+    <!-- PAGE 2: RESUMO EXECUTIVO -->
+    <section data-page="summary">
+        <div class="bg-white px-6 py-3 border-b border-gray-100 flex justify-between items-center">
+            <button onclick="switchPage('timeline')" class="text-gray-400 hover:text-red-600 flex items-center text-sm font-bold transition-colors">
+                <i data-lucide="chevron-left" class="w-4 h-4 mr-1"></i> Voltar para Linha do Tempo
+            </button>
+            <span class="text-[10px] font-black uppercase text-gray-300 tracking-widest">Apresentação iFamily v2.0</span>
+        </div>
+
+        <header class="brand-red text-white py-12 px-6 shadow-lg relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-yellow-400 rounded-bl-full opacity-20 transform translate-x-8 -translate-y-8"></div>
+            <div class="max-w-6xl mx-auto relative z-10">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-3">Resumo Executivo: iFamily</h1>
+                        <p class="text-red-50 text-lg max-w-2xl leading-relaxed">
+                            Visão consolidada das entregas, reestruturações e resultados alcançados. 
+                            Foco em eficiência, acolhimento e experiência do colaborador.
+                        </p>
+                    </div>
+                    <div class="bg-white/10 px-6 py-3 rounded-xl border border-red-400 backdrop-blur-md">
+                        <span class="block text-xs font-semibold text-red-100 uppercase tracking-widest mb-1">Status do Projeto</span>
+                        <span class="block text-xl font-bold text-white flex items-center">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-green-300"></i>
+                            Entregas Concluídas
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-6xl mx-auto px-6 py-12">
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 flex items-start border-l-8 border-l-green-500 hover-lift">
+                    <div class="bg-green-100 p-4 rounded-2xl mr-5">
+                        <i data-lucide="trending-down" class="w-8 h-8 text-green-700"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Otimização de Custos</h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Revisão estratégica dos custos gerados pelo programa. Através de trade-offs inteligentes, alcançamos uma <strong>redução de 35% no custo anual</strong>, preservando o impacto emocional das entregas.
+                        </p>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-50 text-green-700 border border-green-200">
+                            Eficiência Financeira
+                        </span>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 rounded-2xl shadow-xl p-8 flex items-start relative overflow-hidden hover-lift group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-[#EA1D2C] transform rotate-45 translate-x-10 -translate-y-10 group-hover:bg-red-500 transition-colors"></div>
+                    <div class="bg-zinc-800 p-4 rounded-2xl mr-5 border border-zinc-700">
+                        <i data-lucide="globe" class="w-8 h-8 text-yellow-400"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold text-white mb-3">Novo Portal iFamily</h3>
+                        <p class="text-zinc-400 mb-6 text-sm leading-relaxed">
+                            Plataforma reestruturada e estabilizada. O novo ambiente elimina perdas de conteúdo e garante uma navegação segura e fluida para os usuários.
+                        </p>
+                        <a href="https://script.google.com/a/macros/ifood.com.br/s/AKfycbyQNoMfELmkG8FsznslKF5ajxaqCQgJLA4VYHgqU9IervsAe47PVPdxfiSrXn2Zg6aETw/exec" target="_blank" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 font-bold transition-colors">
+                            Acessar Portal <i data-lucide="external-link" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <h2 class="text-3xl font-bold text-gray-900 mb-8 flex items-center">
+                <span class="w-8 h-1 brand-red mr-4 rounded-full"></span>
+                Entregas Estratégicas
+            </h2>
+
+            <!-- Grid Alinhado 2x2 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl">
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 flex flex-col hover-lift h-full">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-red-50 rounded-lg mr-3">
+                            <i data-lucide="message-square" class="w-6 h-6 brand-red-text"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Fluxo de Atendimento</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">
+                        Mapeamento visual do fluxo conversacional automatizado. Estruturamos caminhos de diálogo para garantir respostas rápidas, padronizadas e empáticas.
+                    </p>
+                    <a href="https://liviapaula-ux.github.io/fluxoifamilyfinal/" target="_blank" class="brand-red-text font-bold text-sm inline-flex items-center hover:opacity-80">
+                        Consultar Fluxo Completo <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </article>
+
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 flex flex-col hover-lift border-t-4 border-t-red-500 h-full">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-red-50 rounded-lg mr-3">
+                            <i data-lucide="target" class="w-6 h-6 brand-red-text"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Mentoria de Carreira</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Modelo especializado aderente à cultura iFood, com gestão de resultados e planos de ação pautados em dados.
+                    </p>
+                    <div class="bg-gray-50 p-3 rounded-lg text-xs text-gray-500 mt-auto font-mono border border-gray-100">
+                        <div class="flex justify-between mb-1"><span>NPS dos encontros:</span> <strong class="text-gray-800 text-sm">9.2</strong></div>
+                        <div class="flex justify-between mb-1"><span>Adesão ao plano:</span> <strong class="text-gray-800 text-sm">85%</strong></div>
+                        <div class="flex justify-between"><span>Evolução do PDI:</span> <strong class="text-gray-800 text-sm">Alta</strong></div>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 flex flex-col hover-lift h-full">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-red-50 rounded-lg mr-3">
+                            <i data-lucide="users" class="w-6 h-6 brand-red-text"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Rodas de Conversas</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">
+                        Encontros tematizados e estruturados para promover um espaço seguro de troca, maximizando o engajamento e o acolhimento.
+                    </p>
+                    <a href="https://liviapaula-ux.github.io/rodasdeconversas/" target="_blank" class="brand-red-text font-bold text-sm inline-flex items-center hover:opacity-80">
+                        Ver Cronograma e Pautas <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </article>
+
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 flex flex-col hover-lift h-full">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-red-50 rounded-lg mr-3">
+                            <i data-lucide="book-open" class="w-6 h-6 brand-red-text"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Letramento de Liderança</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">
+                        Material fundamental para capacitar líderes sobre pautas do iFamily. Orientações práticas de como apoiar times nas jornadas de parentalidade.
+                    </p>
+                    <a href="https://liviapaula-ux.github.io/letramentolideranca/" target="_blank" class="brand-red-text font-bold text-sm inline-flex items-center hover:opacity-80">
+                        Acessar Guia do Líder <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </article>
+            </div>
+        </main>
+
+        <footer class="bg-zinc-900 text-gray-400 py-12 text-center mt-12 border-t-8 border-[#EA1D2C]">
+            <div class="max-w-4xl mx-auto px-6">
+                <h2 class="text-white text-2xl font-bold mb-4">Projeto iFamily</h2>
+                <div class="w-12 h-1 brand-red mx-auto mb-6"></div>
+                <p class="text-zinc-500 italic">"Cuidando de quem faz acontecer."</p>
+            </div>
+        </footer>
+    </section>
+
+    <!-- SCRIPTS -->
+    <script>
+        function switchPage(pageId) {
+            document.querySelectorAll('[data-page]').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.querySelector(`[data-page="${pageId}"]`).classList.add('active');
+            window.scrollTo(0, 0);
+            lucide.createIcons();
+        }
+
+        window.onload = () => {
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
